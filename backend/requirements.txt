@@ -1,0 +1,32 @@
+# API framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Configuration and validation
+pydantic
+pydantic-settings
+python-dotenv
+
+# Database
+sqlalchemy
+alembic
+psycopg[binary]
+
+# AI and authentication
+openai
+httpx
+PyJWT[crypto]
+
+# Windows current-user credential encryption
+pywin32; sys_platform == "win32"
+
+# Speech recognition
+faster-whisper
+
+# Japanese language processing
+sudachipy
+sudachidict-core
+
+# Testing
+pytest
